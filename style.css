@@ -1,0 +1,353 @@
+* {
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+    /* zoom: 120%; */
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+}
+
+body {
+    background-color: #0f172a;
+    /* background-image: url(images\ \(2\).jpeg); */
+    /* background-repeat: no-repeat; */
+    background-size: contain;
+    background-image:
+        radial-gradient(at 0% 0%, hsla(253, 16%, 7%, 1) 0, transparent 50%),
+        radial-gradient(at 25% 0%, hsla(225, 39%, 30%, 1) 0, transparent 50%),
+        radial-gradient(at 50% 0%, hsla(225, 39%, 30%, 1) 0, transparent 50%),
+        radial-gradient(at 75% 0%, hsla(339, 49%, 30%, 1) 0, transparent 50%);
+    margin: 5vh 5vw 5vh vw;
+}
+
+nav {
+    width: 100vw;
+    border: 1px solid white;
+    padding: 2.5vw 0px;
+    display: flex;
+    justify-content: center;
+    gap: 20vw;
+    border-radius: 70px;
+    position: fixed;
+    /* margin-left: 5vw; */
+    top: 0;
+    left: 0;
+    background-color: blueviolet;
+    /* margin-bottom: 15vh; */
+}
+
+li {
+    display: inline;
+    margin: 0px 50px;
+    font-size: 30px;
+    font-weight: 500;
+}
+
+.s1 {
+    padding: 20px;
+    margin: 20px 0px 0px 100px;
+    line-height: 2.0;
+    /* border: white solid 1px; */
+    max-width: 800px;
+    display: flex;
+    /* justify-content: center; */
+    gap: 10vw;
+}
+
+button {
+    background-color: blueviolet;
+    color: white;
+    padding: 30px 60px;
+    border-radius: 40px;
+    display: inline !important;
+    font-size: 20px;
+    font-weight: 1000;
+    margin-top: 50px;
+    border: 3px solid purple;
+}
+
+.s2 {
+    color: white;
+    margin: 200px 200px;
+    /* border: white solid 1px; */
+    height: 300px;
+    padding: 25px;
+    line-height: 2.5;
+    max-width: 500px;
+}
+
+.s3 {
+    /* display: flex;
+    flex-wrap: wrap;
+    justify-content: center; */
+    background-color: rgba(41, 8, 71, 0.849);
+    padding: 45px;
+    border-radius: 35px;
+}
+
+.mage {
+    padding: 300px;
+    border-radius: 40px;
+    border: 1px solid white;
+    width: 300px;
+    background-image: url(me.jpg);
+    background-size: cover;
+}
+
+.bc {
+    font-size: 80px;
+    font-weight: 1000;
+    font-style: oblique;
+}
+
+.bc1 {
+    font-size: 80px;
+    font-weight: 1000;
+    display: inline;
+    max-width: min-content;
+}
+
+.s4 {
+    /* border: solid 1px white; */
+    color: white;
+    /* max-width: max-content; */
+    margin: 200px 135px 0px;
+}
+
+.s5 {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10vw;
+    color: white;
+    margin: 10vh 10vw;
+
+}
+
+.lg {
+    background-color: rgba(41, 8, 71, 0.849);
+    padding: 45px;
+    border-radius: 40px;
+    border: solid purple 1px;
+    width: 90%;
+    height: 90%;
+}
+
+.pimg {
+    width: 15vw;
+    height: 20vh;
+    margin-bottom: 2vh;
+    max-width: fit-content;
+    min-width: fit-content;
+    justify-content: center;
+}
+
+.ld {
+    margin-left: 8vw;
+    font-size: 80px;
+    font-weight: 1000;
+}
+
+.line {
+    max-width: 50vw;
+    border: 3px solid purple;
+    margin-bottom: 100px;
+    width: 50vw;
+    min-width: 50vw;
+    margin-left: 30vw;
+}
+
+button:hover {
+    scale: 1.1;
+}
+
+a:hover {
+    /* scale: 1.1; */
+    background-color: purple;
+    padding: 10px;
+    color: aqua;
+    font-size: 105%;
+    border-radius: 50px;
+}
+
+.et {
+    width: 90%;
+    height: 70%;
+}
+
+@media (max-width: 1700px) {
+    * {
+        zoom: 95%;
+    }
+
+}
+
+@media (max-width: 1600px) {
+    * {
+        zoom: 95%;
+    }
+
+}
+
+@media (max-width: 1550px) {
+    * {
+        zoom: 92.5%;
+    }
+}
+
+@media (max-width: 1500px) {
+    * {
+        zoom: 92.5%;
+    }
+}
+
+@media (max-width: 1400px) {
+    * {
+        zoom: 90%;
+    }
+}
+
+@media (max-width: 1350px) {
+    * {
+        zoom: 90%;
+    }
+}
+
+@media (max-width: 1300px) {
+    * {
+        zoom: 88.5%;
+    }
+}
+
+@media (max-width: 1250px) {
+    * {
+        zoom: 88.5%;
+    }
+}
+
+@media (max-width: 1200px) {
+    * {
+        zoom: 88.5%;
+    }
+}
+
+@media (max-width: 1150px) {
+    * {
+        zoom: 88.5%;
+    }
+}
+
+
+@media (max-width: 1100px) {
+    * {
+        zoom: 87.5%;
+    }
+}
+
+@media (max-width: 1050px) {
+    * {
+        zoom: 87.5%;
+    }
+}
+
+@media (max-width: 1000px) {
+    * {
+        zoom: 85%;
+    }
+}
+
+@media (max-width: 900px) {
+    * {
+        zoom: 83.5%;
+    }
+}
+
+@media (max-width: 850px) {
+    * {
+        zoom: 82.5%;
+    }
+}
+
+@media (max-width: 800px) {
+    * {
+        zoom: 81.5%;
+    }
+}
+
+@media (max-width: 750px) {
+    * {
+        zoom: 81.5%;
+    }
+}
+
+@media (max-width: 700px) {
+    * {
+        zoom: 78.5%;
+    }
+}
+
+@media (max-width: 650px) {
+    * {
+        zoom: 78.5%;
+    }
+}
+
+@media (max-width: 625px) {
+    * {
+        zoom: 77%;
+    }
+}
+
+@media (max-width: 600px) {
+    * {
+        zoom: 76.5%;
+    }
+}
+
+@media (max-width: 575px) {
+    * {
+        zoom: 76%;
+    }
+}
+
+@media (max-width: 550px) {
+    * {
+        zoom: 74.5%;
+    }
+}
+
+@media (max-width: 525px) {
+    * {
+        zoom: 73.5%;
+    }
+}
+
+@media (max-width: 500px) {
+    * {
+        zoom: 72%;
+    }
+}
+
+@media (max-width: 475px) {
+    * {
+        zoom: 72%;
+    }
+}
+
+@media (max-width: 450px) {
+    * {
+        zoom: 71.5%;
+    }
+}
+
+@media (max-width: 400px) {
+    * {
+        zoom: 70%;
+    }
+}
+
+@media (max-width: 300px) {
+    * {
+        zoom: 77.5%;
+    }
+}
